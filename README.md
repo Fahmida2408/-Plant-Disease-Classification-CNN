@@ -68,9 +68,9 @@ The model was evaluated using the PlantVillage dataset. Additional validation us
 - Mobile application development
 
 ## Team Members
-1. [Member 1]
-2. [Member 2]
-3. [Member 3]
+1. Fahmida Rahman
+2. Muntassir Ahmed Nafi
+3. Mufazzal Hasan Khan Midad
 
 ## Course
 Neural Networks and Deep Learning (NNDL)
